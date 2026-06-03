@@ -13,6 +13,9 @@ A python-based password security strength checking tool which will tell how stro
 - Check is there any special character used
 - Based on these rules check the password and score 1 for each rule and it is evaluated as "Weak", "Medium", or "Strong"
 
+## Technologies
+- Python
+
 ## Example output
 
 Enter password: fAa@1234
